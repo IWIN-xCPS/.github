@@ -1,13 +1,14 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact-dark.svg">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead.svg" alt="IWIN-xCPS · Electronic Design Automation">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact-dark.svg?v=2">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead-dark.svg?v=2">
+  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead.svg?v=2" alt="IWIN-xCPS · eXplore-Cyber-Physical System">
 </picture>
 
-**School of Automation and Intelligent Sensing, Shanghai Jiao Tong University**
+**[IWIN Center](https://iwin.sjtu.edu.cn/) · Shanghai Jiao Tong University**  
+School of Automation and Intelligent Sensing
 
-We study how AI can improve digital circuit design. Our research spans RTL generation and verification, logic synthesis, and macro placement.
+We study how AI can improve electronic design automation, from RTL generation and verification to logic synthesis and macro placement.
 
 ## Selected publications
 
@@ -20,12 +21,12 @@ Shukai Liu, Yu Zhou, Qimin Xu<sup>&#42;</sup>, Siyu Wang, Cailian Chen, Xinping 
 *AAAI 2027* · Accepted · [Project](https://github.com/IWIN-xCPS/RTLStrategist) · [Results](https://github.com/IWIN-xCPS/RTLStrategist#main-results) · [BibTeX](https://github.com/IWIN-xCPS/RTLStrategist#citation)
 
 **MAESTRO: Memo-Augmented Multi-Agent Engine for Self-Testing RTL Code Generation with Resource Orchestration**<br>
-Shukai Liu, Yu Zhou, Zirun Huang, Qimin Xu, Cailian Chen<br>
+Shukai Liu, Yu Zhou, Zirun Huang, Qimin Xu<sup>&#42;</sup>, Cailian Chen<br>
 *ASP-DAC 2027* · Accepted · [Conference abstract](https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329720)
 
 **MetaSyn: A Meta-Reinforcement Learning Framework with Multimodal Circuit Representation for Adaptive Logic Synthesis**<br>
-Shukai Liu, Ruoyan Liao, Siyu Wang, Qimin Xu, Cailian Chen<br>
-*DATE 2026* · [DOI](https://doi.org/10.23919/DATE69613.2026.11539367)
+Shukai Liu, Ruoyan Liao, Siyu Wang, Qimin Xu<sup>&#42;</sup>, Cailian Chen<br>
+*DATE 2026* · [Conference abstract](https://date26.date-conference.com/programme#:~:text=METASYN%3A%20A%20META%2DREINFORCEMENT%20LEARNING%20FRAMEWORK) · [DOI](https://doi.org/10.23919/DATE69613.2026.11539367)
 
 <sub>† Equal contribution &nbsp; · &nbsp; &#42; Corresponding author</sub>
 
