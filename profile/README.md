@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/systems-compact-dark.svg">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/systems-compact.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/systems-masthead-dark.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/systems-masthead.svg" alt="IWIN-xCPS · eXplore-Cyber-Physical System">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/feedback-compact-dark.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/feedback-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/feedback-masthead-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/feedback-masthead.svg" alt="IWIN-xCPS · eXplore-Cyber-Physical System">
 </picture>
 
 **[Center for Intelligent Wireless Networks and Cooperative Control](https://iwin.sjtu.edu.cn/) (IWIN Center)**<br>
