@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact-dark.svg?v=2">
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/compact.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead-dark.svg?v=2">
-  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/main/profile/masthead.svg?v=2" alt="IWIN-xCPS · eXplore-Cyber-Physical System">
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/27c05b599516ec0a3431251a49fb3cfb5d157041/profile/compact-dark.svg">
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/27c05b599516ec0a3431251a49fb3cfb5d157041/profile/compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IWIN-xCPS/.github/27c05b599516ec0a3431251a49fb3cfb5d157041/profile/masthead-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/IWIN-xCPS/.github/27c05b599516ec0a3431251a49fb3cfb5d157041/profile/masthead.svg" alt="IWIN-xCPS · eXplore-Cyber-Physical System">
 </picture>
 
 **[IWIN Center](https://iwin.sjtu.edu.cn/) · Shanghai Jiao Tong University**  
