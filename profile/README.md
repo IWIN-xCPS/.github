@@ -14,12 +14,25 @@ Cyber-physical systems link sensing, computation, and action through feedback. A
 - **AI for Electronic Design Automation (EDA)** — How can AI help engineers design, optimize, and verify digital circuits?
 - **AI for Control** — How can controllers learn from data while preserving closed-loop stability?
 
-### Selected Publications
+## Selected publications
 
-- **[DATE 2027]** WireEndPlace
-- **[AAAI 2027]** [RTLStrategist](https://github.com/IWIN-xCPS/RTLStrategist)
-- **[ASP-DAC 2027]** [MAESTRO](https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329720)
-- **[DATE 2026]** [MetaSyn](https://date26.date-conference.com/programme#:~:text=METASYN%3A%20A%20META%2DREINFORCEMENT%20LEARNING%20FRAMEWORK)
+**WireEndPlace: Generative Macro Placement via Wirelength End-State Flow Matching**<br>
+Lexuan Tang<sup>†</sup>, Shukai Liu<sup>†</sup>, Qiqi Zhang, Hengrui Zhang, Qimin Xu<sup>&#42;</sup>, Cailian Chen<br>
+**DATE 2027** · Accepted
+
+**RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation**<br>
+Shukai Liu, Yu Zhou, Qimin Xu<sup>&#42;</sup>, Siyu Wang, Cailian Chen, Xinping Guan<br>
+**AAAI 2027** · Accepted · [Project](https://github.com/IWIN-xCPS/RTLStrategist) · [Results](https://github.com/IWIN-xCPS/RTLStrategist#main-results) · [BibTeX](https://github.com/IWIN-xCPS/RTLStrategist#citation)
+
+**MAESTRO: Memo-Augmented Multi-Agent Engine for Self-Testing RTL Code Generation with Resource Orchestration**<br>
+Shukai Liu<sup>†</sup>, Yu Zhou<sup>†</sup>, Zirun Huang, Qimin Xu<sup>&#42;</sup>, Cailian Chen<br>
+**ASP-DAC 2027** · Accepted · [Conference abstract](https://easychair.org/smart-program/ASP-DAC2027/2027-01-28.html#talk:329720)
+
+**MetaSyn: A Meta-Reinforcement Learning Framework with Multimodal Circuit Representation for Adaptive Logic Synthesis**<br>
+Shukai Liu, Ruoyan Liao, Siyu Wang, Qimin Xu<sup>&#42;</sup>, Cailian Chen<br>
+**DATE 2026** · [Conference abstract](https://date26.date-conference.com/programme#:~:text=METASYN%3A%20A%20META%2DREINFORCEMENT%20LEARNING%20FRAMEWORK) · [DOI](https://doi.org/10.23919/DATE69613.2026.11539367)
+
+<sub>† Equal contribution &nbsp; · &nbsp; &#42; Corresponding author</sub>
 
 ## Research tools
 
